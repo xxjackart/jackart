@@ -1,0 +1,86 @@
+# Jacek Artemiuk: full profile
+
+Source: https://jackart.pl/ (Polish) and https://jackart.pl/en/ (English)
+Role: Technical Program Manager, IoT, AI and delivery
+Location: Warsaw, Poland
+
+## Summary
+
+I lead technical programs where hardware, firmware, cloud and AI meet. 20 years in technology, 9 in program and product delivery. I currently lead IoT product development at EBS Sp. z o.o. (Alarm.com), following an AI voicebot program above PLN 5M net and a 2,000-agent contact center delivered in seven days.
+
+## What I do
+
+- Program and delivery: end-to-end ownership of IoT, AI and cloud initiatives, roadmap, backlog, milestones, dependencies and release readiness
+- Post-merger integration: protocol mapping, compatibility validation, acceptance testing and market rollouts
+- Vendors, budget and stakeholders: multi-vendor delivery, contracts and SLAs, budget ownership and clear trade-offs
+- AI and automation: voicebot programs across ASR, NLP and TTS, plus hands-on RAG, LLM agents, n8n workflows and a self-hosted lab
+
+## Selected outcomes
+
+### Alarm.com platform integration (EBS Sp. z o.o., 2023 - present)
+
+Led post-merger integration of EBS IoT communicators into the Alarm.com platform across hardware, firmware and software teams. Coordinated protocol mapping, compatibility validation and release readiness for international markets. 35+ alarm panel models in acceptance testing; 20,000 legacy devices migrated without hardware replacement.
+
+### OSM.Server at 200,000+ devices (EBS Sp. z o.o., 2022 - present)
+
+Led development and scaling of the OSM.Server proxy platform. Introduced LicenseSpring licensing to protect intellectual property and gain visibility into the installed base, while coordinating architecture, release planning and service continuity. 200,000+ connected devices supported by the platform.
+
+### AI voicebot for a logistics leader (Alfavox, 2021)
+
+Owned scope, budget, vendors and client relationships for an on-premise AI voicebot built on ASR, NLP and TTS. Coordinated two external technology partners, three architecture iterations and multi-stage acceptance testing. PLN 5M+ net contract value; 0.5 s faster response than the market leader. Also delivered a 2,000-agent contact center live in 7 days.
+
+### Product growth and omnichannel data (AQUAEL, 2020 - 2021)
+
+Managed private-label product lines with a data-driven pricing and product strategy. Implemented Akeneo PIM as one source of product information across sales channels. +26% year-on-year e-commerce growth; 800 SKUs unified in Akeneo PIM.
+
+## Experience
+
+- EBS Sp. z o.o. (Alarm.com), Project Manager, IoT Products, Dec 2021 - present, Warsaw, Poland. Post-merger integration into Alarm.com, 35+ alarm panel models, 6 ADCLock security controls, AT&T and Verizon integrations, new SKUs for the US, Brazil and Turkey, 20,000 EBS Classic devices migrated without hardware replacement, OSM.Server for 200,000+ devices, LicenseSpring licensing, MVNO services and SIM distribution legal work, ADC-UDL/ModemFX remote diagnostics for installers, P1 incident remediation of 3,915 devices across 9 customers.
+- Alfavox, Project Manager, Apr 2021 - Nov 2021, Poznań, Poland. AI voicebot above PLN 5M net (AI licenses, deployment, four-year SLA) with Techmo and SentiOne; 3 architecture iterations; response 0.5 s faster than the market leader. Contact center for 2,000 agents live in 7 days. Kubernetes and on-premise infrastructure.
+- AQUAEL Sp. z o.o., Product Manager, Jan 2020 - Apr 2021, Warsaw, Poland. +26% year-on-year e-commerce sales; Akeneo PIM for 800 SKUs; data-driven pricing and market intelligence.
+- Mediguard S.A., Project Manager, Apr 2019 - Nov 2019, Warsaw, Poland. Mediguard telemedicine pilot; requirements from hospitals, primary care clinics and care homes; coordination of diagnostic device vendors and IT platform team.
+- innogy Polska S.A., Marketing Specialist / Project Manager, Aug 2017 - Dec 2018, Warsaw, Poland. SAP CRM campaign module; direct mail response +3 percentage points to 6%; marketing project budget above PLN 3.5M in 2018.
+- Stern AG Polska Sp. z o.o., Purchasing and Sales Coordinator, Nov 2015 - Jun 2017, Warsaw, Poland. Product launches on five European Amazon markets in three months via Amazon FBA; Magento online store.
+- OSKAR Meble, Key Account Manager, Aug 2014 - Oct 2015, Biała Podlaska, Poland. Key client account worth PLN 2M in turnover; order forecasting and production planning eliminated quantity complaints.
+- P.P.U.H. RAPID Sp. z o.o., Analyst, 2013, Biała Podlaska, Poland. Automated design creation for sanitary installations; project financial control and risk monitoring.
+- Poczta Polska S.A., Sales and Network Coordinator, Nov 2005 - Mar 2012, Biała Podlaska, Poland. E-przesyłka implementation; revenue planning and sales coordination for 60 branches.
+
+## How I work
+
+1. Fact base first: start with scope, constraints and risks, then build a roadmap with milestones, owners and a clear definition of done.
+2. One plan across teams: hardware, firmware, software, vendors and stakeholders work from one plan, one backlog and one set of priorities.
+3. Trade-offs visible early: decisions are documented and assumptions surface early, so priorities stay clear when constraints change.
+4. Calm under pressure: P1 incidents get a structured response: contain the impact, diagnose, recover and prevent recurrence.
+
+## AI practice and toolkit
+
+Alongside client programs I build and maintain a self-hosted AI lab: RAG on OpenWebUI with knowledge bases and MCP agents, LLM agents, n8n automation, local models (LM Studio, Bielik), Docker, Kubernetes, Grafana and Prometheus. Homelab in Warsaw and Biała Podlaska: QNAP, Lenovo, Raspberry Pi, Tailscale, backup and security.
+
+Skills:
+- Program and delivery: program and project management, post-merger integration, roadmap, backlog, prioritization, user stories, dependencies and risk, budget, KPIs, acceptance testing, vendor management, stakeholder management, P1 incidents
+- Methods: Waterfall, Agile (Scrum, Kanban, Scrumban)
+- AI: NLP, ASR, TTS, voicebots, RAG, LLMs, AI agents, n8n
+- IoT and systems: firmware, hardware, software, Kubernetes, RabbitMQ, Elasticsearch, Linux, Windows Server, MSSQL
+- Product and tools: PIM (Akeneo), SAP CRM, business analysis, MVP, SQL, Jira, Confluence, MS Project, Jenkins, Git, Docker, Grafana, Prometheus
+
+## Certifications and education
+
+- PRINCE2 Foundation, AXELOS (2023 - 2026)
+- Enterprise Agile: Growing Scrum, LinkedIn (2021)
+- PMP Exam Prep, Udemy (2019)
+- Agile Fundamentals, Udemy (2019)
+- Bachelor's degree, Management and Marketing, Pope John Paul II State School of Higher Education in Biała Podlaska (2002 - 2005)
+
+## Languages
+
+Polish (native), English (C1, fluent spoken and written), Russian (B1, basic communication)
+
+## Contact
+
+- Email: jacek.artemiuk@gmail.com
+- LinkedIn: https://www.linkedin.com/in/jacek-artemiuk/
+- Cal.com: https://cal.com/jacek.artemiuk/meeting
+- GitHub: https://github.com/xxjackart
+- Goodreads: https://www.goodreads.com/jacekartemiuk
+- Strava: https://www.strava.com/athletes/21736216
+- Wikidata: https://www.wikidata.org/wiki/Q140698952

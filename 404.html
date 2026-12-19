@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>404 | Jacek Artemiuk</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    padding: 24px; background: #071422; color: #f3f7fc;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-image:
+      radial-gradient(900px 520px at 80% 10%, rgba(42, 105, 161, 0.32), transparent 62%),
+      linear-gradient(135deg, #071422 0%, #0b1d33 55%, #102947 100%);
+  }
+  main { max-width: 560px; }
+  .code { color: #e8ae58; font-family: "SFMono-Regular", Consolas, monospace; font-size: 13px; letter-spacing: 0.14em; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: clamp(2.4rem, 7vw, 4rem); line-height: 1.04; letter-spacing: -0.02em; margin: 18px 0 16px; }
+  p { color: #a8b9cc; font-size: 16px; line-height: 1.7; margin: 0 0 26px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  a.btn { display: inline-flex; align-items: center; padding: 12px 20px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 14px; }
+  a.primary { background: #e8ae58; color: #071422; }
+  a.ghost { border: 1px solid rgba(255, 255, 255, 0.22); color: #f3f7fc; }
+  a:focus-visible { outline: 2px solid #e8ae58; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="code">404 / NOT FOUND</div>
+  <h1>Nie ma tu tej strony.<br>This page does not exist.</h1>
+  <p>Adres jest niepoprawny albo strona została przeniesiona. Wróć na stronę główną, gdzie jest profil, doświadczenie i kontakt.</p>
+  <div class="actions">
+    <a class="btn primary" href="/">Strona główna (PL)</a>
+    <a class="btn ghost" href="/en/">English home page</a>
+  </div>
+</main>
+</body>
+</html>

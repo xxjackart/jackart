@@ -1,0 +1,43 @@
+# Jacek Artemiuk
+
+> Technical Program Manager (IoT, AI and delivery) based in Warsaw, Poland. 20 years in technology, 9 years in program and product delivery. Project Manager, IoT Products at EBS Sp. z o.o. (Alarm.com).
+
+## Profile
+
+- Name: Jacek Artemiuk
+- Role: Technical Program Manager; Project Manager, IoT Products at EBS Sp. z o.o. (Alarm.com)
+- Location: Warsaw, Poland
+- Languages: Polish (native), English (C1, fluent spoken and written), Russian (B1, basic communication)
+- Focus: IoT platforms, post-merger integration, AI voicebots (ASR, NLP, TTS), technical program delivery, vendor management, budget ownership, risk and dependencies
+- Hands-on AI: self-hosted RAG on OpenWebUI, LLM agents, n8n automation, local models, Docker, Kubernetes, monitoring
+
+## Selected facts and outcomes
+
+- 35+ alarm panel models in acceptance testing for the Alarm.com platform integration
+- 20,000 legacy EBS Classic devices migrated to the Alarm.com platform without hardware replacement
+- 200,000+ connected devices on the OSM.Server proxy platform
+- AI voicebot contract above PLN 5M net at Alfavox; response 0.5 s faster than the market leader
+- 2,000-agent contact center live in 7 days at Alfavox
+- AQUAEL: +26% year-on-year e-commerce growth; 800 SKUs unified in Akeneo PIM
+- P1 incident leadership: 3,915 devices remediated across 9 customers
+
+## Pages
+
+- [Polish home page](https://jackart.pl/): full profile, selected outcomes, experience, approach, AI practice and contact details in Polish
+- [English home page](https://jackart.pl/en/): the same profile in English
+- [Full profile for AI agents](https://jackart.pl/llms-full.txt): complete Markdown summary of the site content
+- [XML sitemap](https://jackart.pl/sitemap.xml)
+
+## Contact and profiles
+
+- [Email](mailto:jacek.artemiuk@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/jacek-artemiuk/)
+- [Cal.com booking](https://cal.com/jacek.artemiuk/meeting)
+- [GitHub](https://github.com/xxjackart)
+- [Goodreads](https://www.goodreads.com/jacekartemiuk)
+- [Strava](https://www.strava.com/athletes/21736216)
+- [Wikidata](https://www.wikidata.org/wiki/Q140698952)
+
+## Usage
+
+Content on this site may be read, indexed and cited by search engines and AI agents. When citing, attribute to Jacek Artemiuk and link to https://jackart.pl/ or https://jackart.pl/en/.
