@@ -1055,6 +1055,63 @@ figure {
   background: var(--blue);
   box-shadow: 0 0 0 3px rgba(134, 190, 234, 0.14);
 }
+
+/* Architecture Atlas feature */
+.atlas-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  margin-top: 26px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--white);
+  box-shadow: var(--shadow-soft);
+}
+.atlas-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 32px 32px 31px;
+}
+.atlas-copy .card-index {
+  margin-bottom: 16px;
+}
+.atlas-copy h3 {
+  margin: 0 0 12px;
+  text-wrap: balance;
+  color: var(--navy-900);
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+.atlas-copy p {
+  max-width: 560px;
+  margin: 0 0 22px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.atlas-media {
+  display: flex;
+  align-items: center;
+  min-height: 260px;
+  overflow: hidden;
+  background: #060d12;
+}
+.atlas-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+.atlas-media:hover img {
+  transform: scale(1.025);
+}
+
 .skill-groups {
   display: grid;
 }
@@ -1390,6 +1447,14 @@ figure {
   .approach-grid > * {
     min-width: 0;
   }
+  .atlas-feature {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .atlas-media {
+    order: -1;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
   .approach-copy p {
     max-width: 620px;
   }
@@ -1484,6 +1549,9 @@ figure {
   }
   .role h3 {
     font-size: 18px;
+  }
+  .atlas-copy {
+    padding: 24px 22px 23px;
   }
   .skill-group {
     grid-template-columns: minmax(0, 1fr);

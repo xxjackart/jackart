@@ -25,8 +25,13 @@
 
 - [Polish home page](https://jackart.pl/): full profile, selected outcomes, experience, approach, AI practice and contact details in Polish
 - [English home page](https://jackart.pl/en/): the same profile in English
+- [Architecture Atlas](https://jackart.pl/atlas/): interactive architecture atlas of a self-hosted private AI platform: 5 layers, 19 capabilities, 16 dependencies, explicit trust boundaries, public architecture only
 - [Full profile for AI agents](https://jackart.pl/llms-full.txt): complete Markdown summary of the site content
 - [XML sitemap](https://jackart.pl/sitemap.xml)
+
+## Independent project
+
+- [Private AI Infrastructure: Architecture Atlas](https://jackart.pl/atlas/): interactive, security-conscious architecture atlas of a local-first AI platform. Five responsibility layers, bounded agency, explicit trust boundaries and architectural decisions; published without sensitive implementation details (no addresses, domains, hostnames, ports, versions, usernames, volumes or live health data).
 
 ## Contact and profiles
 

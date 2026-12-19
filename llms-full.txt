@@ -75,6 +75,10 @@ Skills:
 
 Polish (native), English (C1, fluent spoken and written), Russian (B1, basic communication)
 
+## Independent project: Architecture Atlas
+
+Private AI Infrastructure: Architecture Atlas (https://jackart.pl/atlas/). An interactive, security-conscious architecture atlas of a local-first AI platform: five responsibility layers (Surfaces, Agency, Intelligence, Automation & Records, Trust Plane), 19 capabilities, 16 logical edges, bounded agency, explicit trust boundaries and eight architectural decisions with rejected alternatives. The public version includes tool names, responsibilities and architectural patterns only; it omits addresses, domains, hostnames, locations, ports, software versions, infrastructure usernames, exact data volumes, live health data and service-to-host mappings. Built as static HTML, CSS and vanilla JavaScript with no external runtime dependencies and no tracking.
+
 ## Contact
 
 - Email: jacek.artemiuk@gmail.com

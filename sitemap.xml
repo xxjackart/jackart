@@ -19,4 +19,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://jackart.pl/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jackart.pl/"/>
   </url>
+  <url>
+    <loc>https://jackart.pl/atlas/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
