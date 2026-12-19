@@ -87,4 +87,3 @@ Private AI Infrastructure: Architecture Atlas (https://jackart.pl/atlas/). An in
 - GitHub: https://github.com/xxjackart
 - Goodreads: https://www.goodreads.com/jacekartemiuk
 - Strava: https://www.strava.com/athletes/21736216
-- Wikidata: https://www.wikidata.org/wiki/Q140698952
