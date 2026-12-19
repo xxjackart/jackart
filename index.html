@@ -3,130 +3,698 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jacek Artemiuk — Project Manager</title>
-<meta name="description" content="Jacek Artemiuk — Project Manager z Warszawy. 20+ lat we wdrożeniach systemów IT, IoT i automatyzacji AI.">
-<link rel="alternate" hreflang="en" href="https://jackart.pl/en/">
-<link rel="alternate" hreflang="pl" href="https://jackart.pl/">
-<link rel="alternate" hreflang="x-default" href="https://jackart.pl/">
+<title>Jacek Artemiuk | Technical Program Manager, IoT i AI</title>
+<meta name="description" content="Jacek Artemiuk, Technical Program Manager z Warszawy. 20 lat w technologii, 9 lat w programach i produktach. IoT, AI, integracje po przejęciu i dostarczanie programów technicznych.">
 <link rel="canonical" href="https://jackart.pl/">
+<link rel="alternate" hreflang="pl" href="https://jackart.pl/">
+<link rel="alternate" hreflang="en" href="https://jackart.pl/en/">
+<link rel="alternate" hreflang="x-default" href="https://jackart.pl/">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Jacek Artemiuk — Project Manager">
-<meta property="og:description" content="Jacek Artemiuk — Project Manager z Warszawy. 20+ lat we wdrożeniach systemów IT, IoT i automatyzacji AI.">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Jacek Artemiuk | Technical Program Manager, IoT i AI">
+<meta property="og:description" content="20 lat w technologii, 9 lat w programach i produktach. IoT, AI i integracje po przejęciu, dowiezione z mierzalnym efektem.">
 <meta property="og:url" content="https://jackart.pl/">
-<meta property="og:image" content="https://jackart.pl/portrait.jpg">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="data:,">
-<style>
-  :root {
-    --ink: #1b1f24;
-    --muted: #5a6470;
-    --line: #e3e7eb;
-    --accent: #2f4f6f;
+<meta property="og:image" content="https://jackart.pl/assets/og-card-pl.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jacek Artemiuk, Technical Program Manager">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#071422">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/assets/site.css">
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add("js");
+  var pref = null;
+  try {
+    pref = localStorage.getItem("jackart-lang");
+  } catch (e) {}
+  pref = pref ? pref.toLowerCase() : null;
+  if (pref !== "pl" && pref !== "en") {
+    pref = null;
   }
-  * { box-sizing: border-box; }
-  body {
-    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
-    color: var(--ink); line-height: 1.65; margin: 0;
-    background: #fafbfc;
+  var ua = navigator.userAgent || "";
+  var isBot = /bot|crawl|spider|slurp|bingpreview|facebookexternalhit|embedly/i.test(ua);
+  var nav = (navigator.languages && navigator.languages[0]) || navigator.language || "pl";
+  var browserLang = nav.toLowerCase().indexOf("pl") === 0 ? "pl" : "en";
+  if (!isBot && (pref || browserLang) === "en") {
+    location.replace("/en/" + location.search + location.hash);
   }
-  .wrap { max-width: 52em; margin: 0 auto; padding: 2.5em 1.4em 3em; }
-  .lang { text-align: right; font-size: 0.82em; letter-spacing: 0.04em; margin-bottom: 2em; }
-  .lang a { color: var(--muted); text-decoration: none; }
-  .lang a:hover { color: var(--accent); }
-  .lang .sep { color: var(--line); margin: 0 0.4em; }
-
-  .hero { display: flex; gap: 2em; align-items: center; margin-bottom: 2.6em; }
-  .hero img {
-    width: 148px; height: 148px; object-fit: cover; border-radius: 50%;
-    border: 3px solid #fff; box-shadow: 0 1px 6px rgba(0,0,0,0.14);
-    flex-shrink: 0;
-  }
-  .hero h1 { font-size: 1.65em; margin: 0 0 0.15em; letter-spacing: -0.01em; }
-  .hero .sub { color: var(--muted); margin: 0 0 1em; font-size: 1.02em; }
-  .cta {
-    display: inline-block; background: var(--accent); color: #fff;
-    padding: 0.55em 1.15em; border-radius: 6px; text-decoration: none;
-    font-size: 0.92em; font-weight: 500;
-  }
-  .cta:hover { background: #27425c; }
-
-  h2 {
-    font-size: 1.05em; margin: 2.2em 0 0.6em; padding-bottom: 0.35em;
-    border-bottom: 1px solid var(--line);
-    text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent);
-  }
-  ul { padding-left: 1.25em; margin: 0.6em 0; }
-  li { margin-bottom: 0.25em; }
-
-  footer {
-    margin-top: 3em; padding-top: 1.2em; border-top: 1px solid var(--line);
-    font-size: 0.85em; color: var(--muted);
-    display: flex; flex-wrap: wrap; gap: 0.4em 1.1em;
-  }
-  footer a { color: var(--accent); text-decoration: none; }
-  footer a:hover { text-decoration: underline; }
-
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  @media (max-width: 560px) {
-    .hero { flex-direction: column; text-align: center; gap: 1.2em; }
-  }
-</style>
+})();
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jacek Artemiuk",
-  "jobTitle": "Project Manager",
-  "description": "Project Manager z Warszawy specjalizujący się we wdrożeniach automatyzacji AI i integracji systemów.",
+  "jobTitle": "Technical Program Manager",
+  "description": "Technical Program Manager specjalizujący się w programach IoT i AI, integracjach po przejęciu oraz dostarczaniu złożonych systemów.",
+  "url": "https://jackart.pl/",
   "image": "https://jackart.pl/portrait.jpg",
-  "address": { "@type": "PostalAddress", "addressLocality": "Warszawa", "addressCountry": "PL" },
-  "knowsAbout": ["project management", "automatyzacja procesów", "integracja systemów", "LLM", "n8n", "IoT", "RAG"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Warszawa",
+    "addressCountry": "PL"
+  },
+  "worksFor": {
+    "@type": "Organization",
+    "name": "EBS Sp. z o.o. (Alarm.com)"
+  },
+  "knowsAbout": [
+    "Technical program management",
+    "IoT",
+    "AI delivery",
+    "Post-merger integration",
+    "Voicebots",
+    "ASR",
+    "NLP",
+    "TTS",
+    "Kubernetes",
+    "Project management",
+    "Vendor management",
+    "Risk management"
+  ],
+  "knowsLanguage": [
+    { "@type": "Language", "name": "Polish" },
+    { "@type": "Language", "name": "English" },
+    { "@type": "Language", "name": "Russian" }
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Państwowa Szkoła Wyższa im. Papieża Jana Pawła II w Białej Podlaskiej"
+  },
   "sameAs": [
     "https://www.linkedin.com/in/jacek-artemiuk/",
     "https://github.com/xxjackart",
     "https://www.goodreads.com/jacekartemiuk",
     "https://www.strava.com/athletes/21736216",
     "https://www.wikidata.org/wiki/Q140698952"
-  ],
-  "url": "https://jackart.pl/"
+  ]
 }
 </script>
 </head>
 <body>
-<main class="wrap">
-  <div class="lang"><a href="/en/">EN</a><span class="sep">|</span><strong>PL</strong></div>
+<a class="skip-link" href="#main">Przejdź do treści</a>
 
-  <div class="hero">
-    <img src="/portrait.jpg" alt="Jacek Artemiuk">
-    <div>
-      <h1>Jacek Artemiuk</h1>
-      <p class="sub">Project Manager z Warszawy. 20+ lat we wdrożeniach systemów IT, IoT i automatyzacji AI.</p>
-      <a class="cta" href="https://cal.com/jacek.artemiuk/meeting">Umów rozmowę →</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="Jacek Artemiuk, strona główna">
+      <svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true" focusable="false">
+        <rect width="34" height="34" rx="9" fill="#102945"/>
+        <path d="M7 22.5c3.6-1.4 6.6-1.9 10-5s6.2-5.7 10-6.9" fill="none" stroke="#86beea" stroke-width="2" stroke-linecap="round"/>
+        <path d="M7 27c5-1.9 8.8-2.5 12.6-5.2S26 17.6 28 16.7" fill="none" stroke="#e8ae58" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="18.4" cy="16.2" r="2.3" fill="#102945" stroke="#e8ae58" stroke-width="1.4"/>
+      </svg>
+      <span>
+        <span class="brand-name">Jacek Artemiuk</span>
+        <span class="brand-role">TPM · IoT · AI</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Nawigacja główna">
+      <a href="#profile">Profil</a>
+      <a href="#outcomes">Rezultaty</a>
+      <a href="#experience">Doświadczenie</a>
+      <a href="#approach">Podejście</a>
+      <a href="#toolkit">Kompetencje</a>
+      <a href="#contact">Kontakt</a>
+    </nav>
+
+    <div class="header-tools">
+      <div class="lang-switch" role="group" aria-label="Wybór języka">
+        <a href="/" data-lang-link="pl" aria-current="true" lang="pl">PL</a>
+        <a href="/en/" data-lang-link="en" lang="en">EN</a>
+      </div>
+      <a class="header-cta" href="https://cal.com/jacek.artemiuk/meeting" target="_blank" rel="noopener noreferrer">Porozmawiajmy <span aria-hidden="true">↗</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Otwórz menu" data-label-open="Otwórz menu" data-label-close="Zamknij menu">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
     </div>
   </div>
+</header>
 
-  <h2>Czym się zajmuję</h2>
-  <p>Prowadzę projekty integracji systemów i automatyzacji procesów — od voicebotów AI (ASR/NLP/TTS, &gt;5 mln PLN) przez systemy contact center (2000 agentów) po własne workflowy LLM (n8n, RAG, modele lokalne).</p>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <svg class="hero-art" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <defs>
+        <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+          <path d="M48 0H0V48" fill="none" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+        </pattern>
+        <linearGradient id="blueLine" x1="280" y1="540" x2="1440" y2="220" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#6aa9dc" stop-opacity="0"/>
+          <stop offset=".28" stop-color="#7fb9e8" stop-opacity=".55"/>
+          <stop offset="1" stop-color="#a3cff1" stop-opacity=".9"/>
+        </linearGradient>
+        <linearGradient id="amberLine" x1="360" y1="620" x2="1440" y2="380" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#c58a35" stop-opacity="0"/>
+          <stop offset=".3" stop-color="#e8ae58" stop-opacity=".5"/>
+          <stop offset="1" stop-color="#f2bc6c" stop-opacity=".85"/>
+        </linearGradient>
+        <linearGradient id="paleLine" x1="480" y1="680" x2="1440" y2="560" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#b7d8f3" stop-opacity="0"/>
+          <stop offset=".35" stop-color="#b7d8f3" stop-opacity=".28"/>
+          <stop offset="1" stop-color="#b7d8f3" stop-opacity=".45"/>
+        </linearGradient>
+      </defs>
+      <rect width="1440" height="720" fill="url(#grid)"/>
+      <g fill="none" stroke-linecap="round">
+        <path d="M300 548C500 512 672 492 852 416S1196 268 1460 248" stroke="url(#blueLine)" stroke-width="2.2"/>
+        <path d="M390 626C606 574 812 556 1006 494S1284 414 1460 396" stroke="url(#amberLine)" stroke-width="2"/>
+        <path d="M506 684C728 616 968 612 1150 596S1352 594 1460 578" stroke="url(#paleLine)" stroke-width="1.5"/>
+      </g>
+      <g fill="#86beea">
+        <circle cx="852" cy="416" r="3.2"/>
+        <circle cx="1022" cy="350" r="3.2" fill="#a3cff1"/>
+        <circle cx="1228" cy="282" r="3.2"/>
+      </g>
+      <g fill="#e8ae58">
+        <circle cx="1006" cy="494" r="3.2"/>
+        <circle cx="1188" cy="438" r="3.2"/>
+        <circle cx="1352" cy="407" r="3"/>
+      </g>
+      <g fill="#b7d8f3">
+        <circle cx="1150" cy="596" r="2.6"/>
+        <circle cx="1338" cy="586" r="2.6"/>
+      </g>
+      <circle cx="766" cy="456" r="11" fill="none" stroke="#e8ae58" stroke-width="1.6" opacity=".7"/>
+    </svg>
 
-  <h2>Wybrane liczby</h2>
-  <ul>
-    <li>20+ lat doświadczenia, 9 organizacji</li>
-    <li>Voicebot AI: &gt;5 mln PLN, 3 dostawców, 3 iteracje architektury</li>
-    <li>Contact center: 2000 agentów</li>
-    <li>Stack prywatny: 20+ workflowów automatyzacji, self-hosted, zero chmury publicznej</li>
-  </ul>
+    <div class="wrap">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-dark">Warszawa · Technical Program Manager</p>
+          <h1 id="hero-title">Jacek Artemiuk</h1>
+          <p class="hero-tagline">Prowadzę programy techniczne, w których spotykają się hardware, firmware, chmura i AI.</p>
+          <p class="hero-lead">20 lat w technologii i 9 lat w dostarczaniu programów i produktów. Obecnie kieruję rozwojem produktów IoT w EBS (Alarm.com). Wcześniej: voicebot AI o budżecie ponad 5 mln PLN netto oraz centrum kontaktu dla 2 000 agentów wdrożone w 7 dni.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://cal.com/jacek.artemiuk/meeting" target="_blank" rel="noopener noreferrer">Porozmawiajmy <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#experience">Zobacz doświadczenie</a>
+          </div>
+        </div>
 
-  <h2>Jak pracuję</h2>
-  <p>Dokumentuję proces — włącznie z błędami. Case studies i notatki techniczne będą publikowane w sekcji Notatki.</p>
+        <figure class="hero-visual">
+          <div class="portrait-frame">
+            <div class="portrait-inner">
+              <img src="/portrait.jpg" width="533" height="800" alt="Portret Jacka Artemiuka" fetchpriority="high">
+            </div>
+          </div>
+          <figcaption class="portrait-caption">
+            <strong>Project Manager, produkty IoT · EBS (Alarm.com)</strong>
+            Warszawa, Polska
+          </figcaption>
+        </figure>
+      </div>
 
-  <footer>
-    <a href="https://www.linkedin.com/in/jacek-artemiuk/">LinkedIn</a>
-    <a href="https://github.com/xxjackart">GitHub</a>
-    <a href="https://www.goodreads.com/jacekartemiuk">Goodreads</a>
-    <a href="https://www.strava.com/athletes/21736216">Strava</a>
-    <a href="https://cal.com/jacek.artemiuk/meeting">Cal.com</a>
-    <a href="mailto:jacek.artemiuk@gmail.com">E-mail</a>
-</footer>
+      <div class="hero-metrics" role="group" aria-label="Wybrane liczby">
+        <div class="hero-metric">
+          <span class="value">20</span>
+          <span class="label">lat w technologii</span>
+        </div>
+        <div class="hero-metric">
+          <span class="value">9</span>
+          <span class="label">lat w programach i produktach</span>
+        </div>
+        <div class="hero-metric">
+          <span class="value">200 tys.+</span>
+          <span class="label">urządzeń na platformie OSM.Server</span>
+        </div>
+        <div class="hero-metric">
+          <span class="value">5 mln+ PLN</span>
+          <span class="label">kontrakt na voicebota AI, netto</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="profile" aria-labelledby="profile-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">01 · Profil</p>
+          <h2 id="profile-title">Złożone programy, doprowadzone do wdrożenia.</h2>
+        </div>
+        <p class="lead">Pracuję tam, gdzie spotykają się hardware, firmware, chmura i AI. Zamieniam zależności, ryzyko i oczekiwania interesariuszy w jeden plan, który zespół może wykonać.</p>
+      </div>
+
+      <p class="profile-intro reveal">Mam za sobą integracje po przejęciu, platformy IoT w skali ponad 200 000 urządzeń, voiceboty AI, centra kontaktu i rozwój produktów. Prowadziłem zespoły hardware, firmware i software, dostawców zewnętrznych i wdrożenia na rynkach międzynarodowych, z mierzalnymi efektami każdego programu.</p>
+
+      <div class="info-grid">
+        <article class="info-card reveal">
+          <span class="card-index">01</span>
+          <h3>Programy i dostarczanie</h3>
+          <p>Kompleksowe prowadzenie inicjatyw IoT, AI i cloud: roadmapa, backlog, kamienie milowe, zależności i gotowość wydawnicza.</p>
+        </article>
+        <article class="info-card reveal reveal-delay-1">
+          <span class="card-index">02</span>
+          <h3>Integracje po przejęciu</h3>
+          <p>Programy integracji po akwizycji: mapowanie protokołów, walidacja zgodności, testy akceptacyjne i wdrożenia na rynkach zagranicznych.</p>
+        </article>
+        <article class="info-card reveal">
+          <span class="card-index">03</span>
+          <h3>Dostawcy, budżet, interesariusze</h3>
+          <p>Dostarczanie z wieloma dostawcami, umowy i SLA, odpowiedzialność za budżet i czytelne kompromisy, gdy zmieniają się ograniczenia.</p>
+        </article>
+        <article class="info-card reveal reveal-delay-1">
+          <span class="card-index">04</span>
+          <h3>AI i automatyzacja</h3>
+          <p>Programy voicebotów AI (ASR, NLP, TTS) oraz praktyka własna: RAG, agenci LLM, workflowy n8n i środowisko self-hosted.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-paper" id="outcomes" aria-labelledby="outcomes-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">02 · Wybrane rezultaty</p>
+          <h2 id="outcomes-title">Programy z mierzalnymi efektami.</h2>
+        </div>
+        <p class="lead">Kilka przykładów zakresu, złożoności i wyników: integracja platformy IoT, skalowanie do 200 000 urządzeń, wdrożenie AI i wzrost produktu.</p>
+      </div>
+
+      <div class="case-grid">
+        <article class="case-card reveal">
+          <div class="case-top">
+            <span>EBS Sp. z o.o. · Alarm.com</span>
+            <span class="year">2023 – obecnie</span>
+          </div>
+          <h3>Integracja komunikatorów z platformą Alarm.com</h3>
+          <p>Poprowadziłem integrację komunikatorów EBS z platformą Alarm.com po przejęciu, koordynując zespoły hardware, firmware i software. Zakres obejmował mapowanie protokołów, walidację zgodności i gotowość wydawniczą na rynki międzynarodowe.</p>
+          <dl class="case-metrics">
+            <div class="case-metric">
+              <dt class="metric-value">35+</dt>
+              <dd class="metric-label">modeli central alarmowych w testach akceptacyjnych</dd>
+            </div>
+            <div class="case-metric">
+              <dt class="metric-value">20 000</dt>
+              <dd class="metric-label">urządzeń przeniesionych bez wymiany sprzętu</dd>
+            </div>
+          </dl>
+          <ul class="case-tags" aria-label="Obszary">
+            <li>IoT</li>
+            <li>Integracja po przejęciu</li>
+            <li>Testy akceptacyjne</li>
+            <li>Wdrożenie globalne</li>
+          </ul>
+        </article>
+
+        <article class="case-card reveal reveal-delay-1">
+          <div class="case-top">
+            <span>EBS Sp. z o.o. · Alarm.com</span>
+            <span class="year">2022 – obecnie</span>
+          </div>
+          <h3>OSM.Server dla ponad 200 000 urządzeń</h3>
+          <p>Kierowałem rozwojem i skalowaniem platformy proxy OSM.Server. Wdrożyłem licencjonowanie LicenseSpring, które chroniło własność intelektualną i dawało wgląd w rzeczywistą bazę klientów; koordynowałem architekturę, planowanie wydań i ciągłość działania.</p>
+          <dl class="case-metrics">
+            <div class="case-metric">
+              <dt class="metric-value">200 000+</dt>
+              <dd class="metric-label">urządzeń obsługiwanych przez platformę</dd>
+            </div>
+            <div class="case-metric">
+              <dt class="metric-value">LicenseSpring</dt>
+              <dd class="metric-label">licencjonowanie, ochrona IP i widoczność bazy klientów</dd>
+            </div>
+          </dl>
+          <ul class="case-tags" aria-label="Obszary">
+            <li>Skalowalność</li>
+            <li>Kubernetes</li>
+            <li>Release management</li>
+          </ul>
+        </article>
+
+        <article class="case-card reveal">
+          <div class="case-top">
+            <span>Alfavox</span>
+            <span class="year">2021</span>
+          </div>
+          <h3>Voicebot AI dla lidera logistyki</h3>
+          <p>Odpowiadałem za zakres, budżet, dostawców i relację z klientem przy wdrożeniu voicebota AI on-premise (ASR, NLP, TTS). Koordynowałem dwóch dostawców technologicznych, trzy iteracje architektury i wieloetapowe testy akceptacyjne.</p>
+          <dl class="case-metrics">
+            <div class="case-metric">
+              <dt class="metric-value">5 mln+ PLN</dt>
+              <dd class="metric-label">wartość kontraktu netto</dd>
+            </div>
+            <div class="case-metric">
+              <dt class="metric-value">0,5 s</dt>
+              <dd class="metric-label">szybsza reakcja niż najlepsze rozwiązanie na rynku</dd>
+            </div>
+          </dl>
+          <p class="case-note"><strong>Dodatkowo:</strong> centrum kontaktu dla 2 000 agentów uruchomione w 7 dni.</p>
+          <ul class="case-tags" aria-label="Obszary">
+            <li>AI</li>
+            <li>Voicebot</li>
+            <li>Zarządzanie dostawcami</li>
+            <li>Kubernetes</li>
+          </ul>
+        </article>
+
+        <article class="case-card reveal reveal-delay-1">
+          <div class="case-top">
+            <span>AQUAEL</span>
+            <span class="year">2020 – 2021</span>
+          </div>
+          <h3>Wzrost produktów i dane omnichannel</h3>
+          <p>Zarządzałem liniami produktowymi marek własnych, opierając decyzje cenowe i produktowe na danych. Wdrożyłem Akeneo PIM jako jedno źródło informacji o produktach dla kanałów sprzedaży.</p>
+          <dl class="case-metrics">
+            <div class="case-metric">
+              <dt class="metric-value">+26%</dt>
+              <dd class="metric-label">wzrost sprzedaży e-commerce rok do roku</dd>
+            </div>
+            <div class="case-metric">
+              <dt class="metric-value">800</dt>
+              <dd class="metric-label">SKU ujednoliconych w Akeneo PIM</dd>
+            </div>
+          </dl>
+          <ul class="case-tags" aria-label="Obszary">
+            <li>Product management</li>
+            <li>Strategia cenowa</li>
+            <li>PIM</li>
+            <li>E-commerce</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience" aria-labelledby="experience-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">03 · Doświadczenie</p>
+          <h2 id="experience-title">Dwie dekady w technologii i dostarczaniu.</h2>
+        </div>
+        <p class="lead">Od 2005 roku w projektach IT, IoT, produktach i AI. 9 lat w rolach Project Managera i Product Managera, w tym programy o budżecie ponad 5 mln PLN netto.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="role reveal">
+          <div class="role-meta">
+            <span class="dates">grudzień 2021 – obecnie</span>
+            <span class="place">Warszawa, Polska</span>
+          </div>
+          <div>
+            <p class="role-company">EBS Sp. z o.o. (Alarm.com)</p>
+            <h3>Project Manager, produkty IoT</h3>
+            <p class="role-desc">Kieruję integracją komunikatorów EBS z platformą Alarm.com po przejęciu oraz rozwojem produktów IoT i security na rynki globalne. Zarządzam zespołami hardware, firmware i software w modelu hybrydowym Waterfall + Agile.</p>
+            <ul class="role-list">
+              <li><strong>Integracja z Alarm.com:</strong> 35+ modeli central, 6 blokad bezpieczeństwa (ADCLock), integracje z AT&amp;T i Verizon, nowe SKU na USA, Brazylię i Turcję.</li>
+              <li><strong>Migracja urządzeń:</strong> 20 000 urządzeń EBS Classic przeniesionych na platformę Alarm.com bez wymiany sprzętu.</li>
+              <li><strong>OSM.Server:</strong> rozwój platformy proxy dla ponad 200 000 urządzeń; wdrożenie licencjonowania LicenseSpring.</li>
+              <li><strong>MVNO i diagnostyka:</strong> uruchomienie usług MVNO i obsługa prawna globalnej dystrybucji urządzeń z SIM; narzędzie ADC-UDL/ModemFX do zdalnej diagnostyki dla instalatorów.</li>
+              <li><strong>Incydenty P1:</strong> naprawa 3 915 urządzeń z błędem TXRX Power Cycle u 9 klientów oraz rozwiązanie krytycznego incydentu restartu serwera OSM.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="role reveal">
+          <div class="role-meta">
+            <span class="dates">kwiecień 2021 – listopad 2021</span>
+            <span class="place">Poznań, Polska</span>
+          </div>
+          <div>
+            <p class="role-company">Alfavox</p>
+            <h3>Project Manager</h3>
+            <p class="role-desc">Dostarczałem systemy Contact Center i rozwiązania AI w infrastrukturze klienta (Kubernetes), zarządzając programistami, architektami i trenerami NLP.</p>
+            <ul class="role-list">
+              <li><strong>Voicebot AI:</strong> kontrakt ponad 5 mln PLN netto (licencje AI, wdrożenie, 4-letni SLA) z Techmo i SentiOne; 3 iteracje architektury; reakcja bota 0,5 s szybsza niż lider rynku.</li>
+              <li><strong>Contact center:</strong> wdrożenie systemu dla 2 000 agentów w 7 dni u kluczowego klienta.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="role reveal">
+          <div class="role-meta">
+            <span class="dates">styczeń 2020 – kwiecień 2021</span>
+            <span class="place">Warszawa, Polska</span>
+          </div>
+          <div>
+            <p class="role-company">AQUAEL Sp. z o.o.</p>
+            <h3>Product Manager</h3>
+            <p class="role-desc">Zarządzałem liniami produktowymi marek własnych, z decyzjami opartymi na danych rynkowych.</p>
+            <ul class="role-list">
+              <li><strong>Wzrost e-commerce:</strong> +26% sprzedaży rok do roku dzięki strategii cenowej i szybszemu wprowadzaniu produktów pod trendy.</li>
+              <li><strong>PIM:</strong> wdrożenie Akeneo dla 800 SKU, ujednolicenie danych produktowych w kanałach sprzedaży.</li>
+            </ul>
+          </div>
+        </article>
+
+        <p class="timeline-divider">Wcześniejsze doświadczenie</p>
+
+        <article class="role compact reveal">
+          <div class="role-meta">
+            <span class="dates">kwiecień 2019 – listopad 2019</span>
+            <span class="place">Warszawa, Polska</span>
+          </div>
+          <div>
+            <p class="role-company">Mediguard S.A.</p>
+            <h3>Project Manager</h3>
+            <p class="role-desc">Prowadziłem pilotaż systemu telemedycznego Mediguard. Zbierałem wymagania od szpitali, POZ i domów opieki; koordynowałem dostawców urządzeń diagnostycznych i zespół platformy IT.</p>
+          </div>
+        </article>
+
+        <article class="role compact reveal">
+          <div class="role-meta">
+            <span class="dates">sierpień 2017 – grudzień 2018</span>
+            <span class="place">Warszawa, Polska</span>
+          </div>
+          <div>
+            <p class="role-company">innogy Polska S.A.</p>
+            <h3>Specjalista ds. marketingu / Project Manager</h3>
+            <p class="role-desc">Prowadziłem projekty IT i biznesowe, w tym rozwój modułu kampanii SAP CRM i optymalizację kampanii marketingowych. Wzrost wskaźnika odpowiedzi direct mail o 3 p.p. (do 6%); budżet projektów marketingowych powyżej 3,5 mln PLN w 2018 roku.</p>
+          </div>
+        </article>
+
+        <article class="role compact reveal">
+          <div class="role-meta">
+            <span class="dates">listopad 2015 – czerwiec 2017</span>
+            <span class="place">Warszawa, Polska</span>
+          </div>
+          <div>
+            <p class="role-company">Stern AG Polska Sp. z o.o.</p>
+            <h3>Koordynator zakupów i sprzedaży</h3>
+            <p class="role-desc">Zakupy, sprzedaż i e-commerce. Wprowadzenie produktów na pięć rynków Amazon w Europie w 3 miesiące w modelu Amazon FBA oraz wdrożenie sklepu internetowego Magento.</p>
+          </div>
+        </article>
+
+        <article class="role compact reveal">
+          <div class="role-meta">
+            <span class="dates">sierpień 2014 – październik 2015</span>
+            <span class="place">Biała Podlaska, Polska</span>
+          </div>
+          <div>
+            <p class="role-company">OSKAR Meble</p>
+            <h3>Key Account Manager</h3>
+            <p class="role-desc">Klient kluczowy o obrocie 2 mln PLN; prognozowanie zamówień i planowanie produkcji, które wyeliminowały reklamacje ilościowe.</p>
+          </div>
+        </article>
+
+        <article class="role compact reveal">
+          <div class="role-meta">
+            <span class="dates">2013</span>
+            <span class="place">Biała Podlaska, Polska</span>
+          </div>
+          <div>
+            <p class="role-company">P.P.U.H. RAPID Sp. z o.o.</p>
+            <h3>Analityk</h3>
+            <p class="role-desc">Automatyzacja tworzenia projektów budowlano-wykonawczych instalacji sanitarnych; kontrola finansowa projektów i monitorowanie ryzyka.</p>
+          </div>
+        </article>
+
+        <article class="role compact reveal">
+          <div class="role-meta">
+            <span class="dates">listopad 2005 – marzec 2012</span>
+            <span class="place">Biała Podlaska, Polska</span>
+          </div>
+          <div>
+            <p class="role-company">Poczta Polska S.A.</p>
+            <h3>Koordynator sprzedaży i sieci</h3>
+            <p class="role-desc">Wdrożenie E-przesyłki, planowanie przychodów i koordynacja sprzedaży dla 60 placówek w Oddziale Regionalnym.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="approach" aria-labelledby="approach-title">
+    <svg class="approach-art" viewBox="0 0 900 520" fill="none" aria-hidden="true" focusable="false">
+      <path d="M-20 360C180 300 310 306 470 210S760 80 940 60" stroke="rgba(134,190,234,.5)" stroke-width="1.6"/>
+      <path d="M40 470C240 390 420 380 590 310S790 250 940 230" stroke="rgba(232,174,88,.42)" stroke-width="1.4"/>
+      <path d="M130 520C330 430 540 436 700 390S840 370 940 350" stroke="rgba(183,216,243,.2)" stroke-width="1.2"/>
+      <circle cx="470" cy="210" r="3" fill="rgba(134,190,234,.7)"/>
+      <circle cx="590" cy="310" r="3" fill="rgba(232,174,88,.7)"/>
+      <circle cx="470" cy="210" r="12" fill="none" stroke="rgba(232,174,88,.45)" stroke-width="1.2"/>
+    </svg>
+    <div class="wrap">
+      <div class="approach-grid">
+        <div class="approach-copy reveal">
+          <p class="eyebrow eyebrow-dark">04 · Podejście</p>
+          <h2 id="approach-title">Jak pracuję</h2>
+          <p>Zasady, które porządkują programy: najpierw fakty, jeden plan, widoczne kompromisy i spokój w kryzysie.</p>
+        </div>
+
+        <div class="principles">
+          <article class="principle reveal">
+            <span class="num">01</span>
+            <h3>Najpierw fakty</h3>
+            <p>Zaczynam od zakresu, ograniczeń i ryzyka. Potem roadmapa z kamieniami milowymi, właścicielami i jasnym definition of done.</p>
+          </article>
+          <article class="principle reveal reveal-delay-1">
+            <span class="num">02</span>
+            <h3>Jeden plan dla wszystkich</h3>
+            <p>Hardware, firmware, software, dostawcy i interesariusze pracują na jednym planie, backlogu i zestawie priorytetów.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="num">03</span>
+            <h3>Kompromisy widoczne wcześnie</h3>
+            <p>Decyzje są dokumentowane, a założenia wychodzą na wierzch, zanim zmienią się ograniczenia.</p>
+          </article>
+          <article class="principle reveal reveal-delay-1">
+            <span class="num">04</span>
+            <h3>Spokój pod presją</h3>
+            <p>Incydenty P1 mają uporządkowaną reakcję: ograniczyć skutki, zdiagnozować, przywrócić działanie i zapobiec powtórce.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-paper" id="toolkit" aria-labelledby="toolkit-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">05 · Praktyka AI i kompetencje</p>
+          <h2 id="toolkit-title">AI w praktyce, nie tylko na slajdach.</h2>
+        </div>
+        <p class="lead">Poza programami klienckimi buduję i utrzymuję środowisko AI self-hosted. Dzięki temu decyzje programowe opieram na zrozumieniu, jak systemy działają w praktyce.</p>
+      </div>
+
+      <div class="toolkit-grid">
+        <aside class="practice-card reveal">
+          <span class="card-index">SELF-HOSTED LAB</span>
+          <h3>Praktyka AI i automatyzacji</h3>
+          <p>RAG na OpenWebUI z bazami wiedzy i agentami MCP, agenci LLM, automatyzacje n8n, lokalne modele, Docker, Kubernetes i monitoring.</p>
+          <ul class="practice-list">
+            <li>Self-hosted RAG na OpenWebUI z bazami wiedzy i agentami MCP</li>
+            <li>Agenci LLM, workflowy n8n i integracje API</li>
+            <li>Lokalne modele (LM Studio, Bielik), Docker, Kubernetes, Grafana i Prometheus</li>
+            <li>Homelab w Warszawie i Białej Podlaskiej: QNAP, Lenovo, Raspberry Pi, Tailscale, backup i bezpieczeństwo</li>
+          </ul>
+        </aside>
+
+        <div class="skill-groups reveal reveal-delay-1">
+          <div class="skill-group">
+            <h3>Programy i dostarczanie</h3>
+            <p>Zarządzanie programami i projektami <span>·</span> Integracje po przejęciu <span>·</span> Roadmapa <span>·</span> Backlog <span>·</span> Priorytetyzacja <span>·</span> User stories <span>·</span> Zależności i ryzyko <span>·</span> Budżet <span>·</span> KPI <span>·</span> Testy akceptacyjne <span>·</span> Zarządzanie dostawcami <span>·</span> Interesariusze <span>·</span> Incydenty P1</p>
+          </div>
+          <div class="skill-group">
+            <h3>Metodyki</h3>
+            <p>Waterfall <span>·</span> Agile (Scrum, Kanban, Scrumban)</p>
+          </div>
+          <div class="skill-group">
+            <h3>AI</h3>
+            <p>NLP <span>·</span> ASR <span>·</span> TTS <span>·</span> Voiceboty <span>·</span> RAG <span>·</span> LLM <span>·</span> Agenci AI <span>·</span> n8n</p>
+          </div>
+          <div class="skill-group">
+            <h3>IoT i systemy</h3>
+            <p>Firmware <span>·</span> Hardware <span>·</span> Software <span>·</span> Kubernetes <span>·</span> RabbitMQ <span>·</span> Elasticsearch <span>·</span> Linux <span>·</span> Windows Server <span>·</span> MSSQL</p>
+          </div>
+          <div class="skill-group">
+            <h3>Produkt i narzędzia</h3>
+            <p>PIM (Akeneo) <span>·</span> SAP CRM <span>·</span> Analiza biznesowa <span>·</span> MVP <span>·</span> SQL <span>·</span> Jira <span>·</span> Confluence <span>·</span> MS Project <span>·</span> Jenkins <span>·</span> Git <span>·</span> Docker <span>·</span> Grafana <span>·</span> Prometheus</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="credentials">
+        <div class="cred-block reveal">
+          <h3>Certyfikaty i szkolenia</h3>
+          <ul>
+            <li>PRINCE2 Foundation, AXELOS (2023–2026)</li>
+            <li>Enterprise Agile: Growing Scrum, LinkedIn (2021)</li>
+            <li>PMP Exam Prep, Udemy (2019)</li>
+            <li>Agile Fundamentals, Udemy (2019)</li>
+          </ul>
+          <a class="cred-link" href="https://www.linkedin.com/in/jacek-artemiuk/" target="_blank" rel="noopener noreferrer">Pełna lista na LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="cred-block reveal reveal-delay-1">
+          <h3>Wykształcenie</h3>
+          <ul>
+            <li>Licencjat, Zarządzanie i Marketing</li>
+            <li><span>Państwowa Szkoła Wyższa im. Papieża Jana Pawła II w Białej Podlaskiej (2002–2005)</span></li>
+          </ul>
+        </div>
+        <div class="cred-block reveal reveal-delay-2">
+          <h3>Języki</h3>
+          <ul>
+            <li>Polski: ojczysty</li>
+            <li>Angielski: C1, biegły w mowie i piśmie</li>
+            <li>Rosyjski: B1, komunikacja podstawowa</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <svg class="contact-art" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <g fill="none" stroke-linecap="round">
+        <path d="M-40 410C240 360 430 370 660 270S1120 150 1480 130" stroke="rgba(134,190,234,.28)" stroke-width="1.8"/>
+        <path d="M-40 470C300 390 560 395 790 320S1180 250 1480 230" stroke="rgba(232,174,88,.25)" stroke-width="1.5"/>
+        <path d="M40 520C380 420 680 430 900 390S1290 380 1480 356" stroke="rgba(183,216,243,.15)" stroke-width="1.2"/>
+      </g>
+      <circle cx="660" cy="270" r="3" fill="rgba(134,190,234,.55)"/>
+      <circle cx="900" cy="315" r="3" fill="rgba(232,174,88,.5)"/>
+      <circle cx="660" cy="270" r="12" fill="none" stroke="rgba(232,174,88,.35)" stroke-width="1.2"/>
+    </svg>
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow eyebrow-dark">06 · Kontakt</p>
+          <h2 id="contact-title">Porozmawiajmy o Twoim programie.</h2>
+          <p>Otwarty na rozmowy o programach technicznych, platformach IoT, wdrożeniach AI i złożonych integracjach. Najszybsza droga to krótka rozmowa lub e-mail.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://cal.com/jacek.artemiuk/meeting" target="_blank" rel="noopener noreferrer">Umów rozmowę <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="mailto:jacek.artemiuk@gmail.com">jacek.artemiuk@gmail.com</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/jacek-artemiuk/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="contact-panel reveal reveal-delay-1">
+          <div class="contact-row">
+            <span class="label">Lokalizacja</span>
+            <span class="value">Warszawa, Polska</span>
+          </div>
+          <div class="contact-row">
+            <span class="label">Obecnie</span>
+            <span class="value">Project Manager, produkty IoT · EBS (Alarm.com)</span>
+          </div>
+          <div class="contact-row">
+            <span class="label">Języki</span>
+            <span class="value">Polski · <span lang="en">English</span> · <span lang="ru">Русский</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© 2026 Jacek Artemiuk · Warszawa</span>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/jacek-artemiuk/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/xxjackart" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.goodreads.com/jacekartemiuk" target="_blank" rel="noopener noreferrer">Goodreads</a>
+      <a href="https://www.strava.com/athletes/21736216" target="_blank" rel="noopener noreferrer">Strava</a>
+      <a href="mailto:jacek.artemiuk@gmail.com">E-mail</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
